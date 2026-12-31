@@ -3,7 +3,7 @@ name: Build Momo Widget APK
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [ master ]
 
 permissions:
   contents: read
