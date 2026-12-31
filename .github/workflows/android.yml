@@ -1,6 +1,5 @@
 name: Build Momo Widget APK
-on:
-  workflow_dispatch:
+on:  workflow_dispatch:
   push:
     branches: [ main ]
 permissions:
@@ -14,7 +13,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
       - name: Install Android SDK packages
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Install Gradle
@@ -27,3 +26,4 @@ jobs:
         with:
           name: Momo-Widget-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
